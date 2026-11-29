@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-11-28T04:21:01.9718634Z",
+  "lastUpdated": "2026-11-29T17:40:48.1829679Z",
   "totalCount": 42,
   "packageBaseUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages",
   "categories": [
@@ -2628,7 +2628,7 @@
       "rating": 0,
       "reviewCount": 0,
       "publishedAt": "2026-11-28T04:20:59.8438491",
-      "updatedAt": "2026-11-28T04:21:00.4101941Z",
+      "updatedAt": "2026-11-28T04:21:00.4101941",
       "isFeatured": false,
       "allowPublicDemo": false,
       "videoUrls": [],
@@ -2880,7 +2880,7 @@
     },
     {
       "id": "swagger-editor",
-      "latestVersion": "1.1.1",
+      "latestVersion": "1.1.2",
       "name": "Swagger Studio",
       "nameAr": "\u0627\u0633\u062A\u0648\u062F\u064A\u0648 Swagger",
       "description": "Professional OpenAPI/Swagger studio: edit, validate, split, import (cURL, Postman, HAR), merge, and generate SDKs",
@@ -2941,12 +2941,20 @@
       "downloads": 116,
       "rating": 5.00,
       "reviewCount": 1,
-      "publishedAt": "2026-11-25T21:35:00.3222485",
-      "updatedAt": "2026-11-25T21:35:00.3227443",
+      "publishedAt": "2026-11-29T17:40:45.8668523Z",
+      "updatedAt": "2026-11-29T17:40:45.8673881Z",
       "isFeatured": false,
       "allowPublicDemo": true,
       "videoUrls": [],
       "versions": [
+        {
+          "version": "1.1.2",
+          "packageUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages/swagger-editor/1.1.2/package.adwatekplugin",
+          "packageSize": 602368,
+          "packageChecksum": "677ce9e2cf811a84b43a322c53b7ff1d22dae839a1974a54948fdc2097407181",
+          "minPlatformVersion": "1.0.0",
+          "publishedAt": "2026-11-29T17:40:45.8668523Z"
+        },
         {
           "version": "1.1.1",
           "packageUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages/swagger-editor/1.1.1/package.adwatekplugin",
