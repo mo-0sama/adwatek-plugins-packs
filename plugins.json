@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-08T08:35:23.5975564Z",
+  "lastUpdated": "2026-12-08T10:39:30.6146164Z",
   "totalCount": 43,
   "packageBaseUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages",
   "categories": [
@@ -2272,7 +2272,7 @@
     },
     {
       "id": "live-preview-tunnel",
-      "latestVersion": "1.0.0",
+      "latestVersion": "1.0.1",
       "name": "Live Preview Public Tunnel",
       "nameAr": "\u0646\u0641\u0642 \u0627\u0644\u0645\u0639\u0627\u064A\u0646\u0629 \u0648\u0645\u0634\u0627\u0631\u0643\u0629 \u0627\u0644\u062E\u0648\u0627\u062F\u0645 \u0627\u0644\u0645\u062D\u0644\u064A\u0629",
       "description": "Share local development servers with clients over encrypted P2P WebRTC tunnels with PIN access, traffic inspector, and live visual feedback",
@@ -2328,12 +2328,20 @@
       "downloads": 0,
       "rating": 0,
       "reviewCount": 0,
-      "publishedAt": "2026-12-07T22:56:52.0517367",
-      "updatedAt": "2026-12-07T22:56:52.0520720",
+      "publishedAt": "2026-12-08T10:39:28.7071096Z",
+      "updatedAt": "2026-12-08T10:39:28.7071531Z",
       "isFeatured": false,
       "allowPublicDemo": false,
       "videoUrls": [],
       "versions": [
+        {
+          "version": "1.0.1",
+          "packageUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages/live-preview-tunnel/1.0.1/package.adwatekplugin",
+          "packageSize": 64365,
+          "packageChecksum": "df36d3a03af7dc853e3ff5e14653ecd8d06a128291a7ff972b47ca2f360bebf3",
+          "minPlatformVersion": "1.0.0",
+          "publishedAt": "2026-12-08T10:39:28.7071096Z"
+        },
         {
           "version": "1.0.0",
           "packageUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages/live-preview-tunnel/1.0.0/package.adwatekplugin",
@@ -3103,7 +3111,7 @@
       "rating": 0,
       "reviewCount": 0,
       "publishedAt": "2026-12-08T08:35:20.1226790",
-      "updatedAt": "2026-12-08T08:35:21.3452147Z",
+      "updatedAt": "2026-12-08T08:35:21.3452147",
       "isFeatured": false,
       "allowPublicDemo": false,
       "videoUrls": [],
