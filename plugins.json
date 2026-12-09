@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-08T10:39:30.6146164Z",
-  "totalCount": 43,
+  "lastUpdated": "2026-12-09T13:12:33.7711248Z",
+  "totalCount": 44,
   "packageBaseUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages",
   "categories": [
     {
@@ -2325,11 +2325,11 @@
       "changelog": "",
       "repositoryType": "GitHub",
       "repositoryUrl": "",
-      "downloads": 0,
+      "downloads": 2,
       "rating": 0,
       "reviewCount": 0,
-      "publishedAt": "2026-12-08T10:39:28.7071096Z",
-      "updatedAt": "2026-12-08T10:39:28.7071531Z",
+      "publishedAt": "2026-12-08T10:39:28.7071096",
+      "updatedAt": "2026-12-08T10:39:28.7071531",
       "isFeatured": false,
       "allowPublicDemo": false,
       "videoUrls": [],
@@ -2340,7 +2340,7 @@
           "packageSize": 64365,
           "packageChecksum": "df36d3a03af7dc853e3ff5e14653ecd8d06a128291a7ff972b47ca2f360bebf3",
           "minPlatformVersion": "1.0.0",
-          "publishedAt": "2026-12-08T10:39:28.7071096Z"
+          "publishedAt": "2026-12-08T10:39:28.7071096"
         },
         {
           "version": "1.0.0",
@@ -2411,7 +2411,7 @@
       "changelog": "",
       "repositoryType": "GitHub",
       "repositoryUrl": "",
-      "downloads": 43,
+      "downloads": 44,
       "rating": 5.00,
       "reviewCount": 1,
       "publishedAt": "2026-11-25T21:37:49.5089955",
@@ -2896,6 +2896,78 @@
       ]
     },
     {
+      "id": "redis-manager",
+      "latestVersion": "1.0.0",
+      "name": "Redis Manager",
+      "nameAr": "\u0645\u062F\u064A\u0631 Redis",
+      "description": "Multi-engine Redis, Valkey, Dragonfly, KeyDB \u0026 Garnet workspace with Native Queue Inspector, Codec Pipeline, Visual Diff \u0026 Production Guardrails",
+      "descriptionAr": "\u0645\u0633\u0627\u062D\u0629 \u0639\u0645\u0644 \u0645\u062A\u0643\u0627\u0645\u0644\u0629 \u0644\u0625\u062F\u0627\u0631\u0629 Redis \u0648Valkey \u0648Dragonfly \u0648KeyDB \u0648Garnet \u0645\u0639 \u0641\u0627\u062D\u0635 \u0637\u0648\u0627\u0628\u064A\u0631 \u0627\u0644\u0645\u0647\u0627\u0645\u060C \u0648\u0645\u0639\u0627\u0644\u062C \u0627\u0644\u062A\u0631\u0645\u064A\u0632\u060C \u0648\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0628\u0635\u0631\u064A\u0629\u060C \u0648\u062D\u0645\u0627\u064A\u0629 \u0627\u0644\u0625\u0646\u062A\u0627\u062C",
+      "longDescription": "Full-featured Redis \u0026 Valkey management studio for Adwatek. Inspect keys with non-blocking SCAN and virtualized trees, decode/edit compressed MsgPack/Protobuf/CBOR/JSON payloads, manage BullMQ/Sidekiq/Hangfire/Celery/Laravel/Asynq queues, monitor Streams and Pub/Sub, run Lua/Functions and atomic MULTI/EXEC transactions, profile memory \u0026 TTL stampedes, and diff or migrate across environments safely.",
+      "longDescriptionAr": "\u0627\u0633\u062A\u0648\u062F\u064A\u0648 \u0645\u062A\u0643\u0627\u0645\u0644 \u0644\u0625\u062F\u0627\u0631\u0629 Redis \u0648Valkey \u0641\u064A \u0623\u062F\u0648\u0627\u062A\u0643. \u062A\u0635\u0641\u062D \u0627\u0644\u0645\u0641\u0627\u062A\u064A\u062D \u0628\u0627\u0633\u062A\u062E\u062F\u0627\u0645 SCAN \u063A\u064A\u0631 \u0627\u0644\u062D\u0627\u062C\u0632\u060C \u0648\u0641\u0643 \u062A\u0634\u0641\u064A\u0631 \u062D\u0645\u0648\u0644\u0627\u062A MsgPack/Protobuf/CBOR/JSON \u0627\u0644\u0645\u0636\u063A\u0648\u0637\u0629 \u0648\u062A\u0639\u062F\u064A\u0644\u0647\u0627\u060C \u0648\u0623\u062F\u0631 \u0637\u0648\u0627\u0628\u064A\u0631 BullMQ \u0648Sidekiq \u0648Hangfire \u0648Celery \u0648Laravel \u0648Asynq\u060C \u0648\u0631\u0627\u0642\u0628 Streams \u0648Pub/Sub\u060C \u0648\u0646\u0641\u0630 Lua \u0648\u0627\u0644\u0645\u0639\u0627\u0645\u0644\u0627\u062A \u0627\u0644\u0630\u0631\u064A\u0629\u060C \u0648\u062D\u0644\u0644 \u0627\u0644\u0630\u0627\u0643\u0631\u0629 \u0648\u0627\u0646\u062A\u0647\u0627\u0621 \u0627\u0644\u0635\u0644\u0627\u062D\u064A\u0629\u060C \u0648\u0642\u0627\u0631\u0646 \u0648\u0627\u0646\u0642\u0644 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0628\u0623\u0645\u0627\u0646.",
+      "categoryId": "data",
+      "category": {
+        "id": "data",
+        "name": "Data Tools",
+        "nameAr": "\u0623\u062F\u0648\u0627\u062A \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A",
+        "description": "Data analysis and database management",
+        "icon": "Database",
+        "color": "#14B8A6",
+        "order": 8
+      },
+      "keywords": [
+        "redis",
+        "valkey",
+        "dragonfly",
+        "keydb",
+        "garnet",
+        "cache",
+        "queues",
+        "bullmq",
+        "streams",
+        "pubsub"
+      ],
+      "platforms": [
+        "web",
+        "desktop"
+      ],
+      "icon": "Zap",
+      "screenshots": [],
+      "author": {
+        "id": "2d1da70d-37a1-45e7-b7a8-dbc6ee51ab7f",
+        "name": "Mohamed Osama",
+        "avatar": "https://profileapi.adwatek.com/avatars/7505cda480744cd88af39600c11c50f6.png"
+      },
+      "authorId": "2d1da70d-37a1-45e7-b7a8-dbc6ee51ab7f",
+      "pricingType": "free",
+      "price": 0,
+      "currency": "USD",
+      "licenseType": "Proprietary",
+      "licenseUrl": "",
+      "homepage": "",
+      "documentation": "",
+      "changelog": "",
+      "repositoryType": "GitHub",
+      "repositoryUrl": "",
+      "downloads": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "publishedAt": "2026-12-09T13:12:31.0037079Z",
+      "updatedAt": "2026-12-09T13:12:31.0039785Z",
+      "isFeatured": false,
+      "allowPublicDemo": false,
+      "videoUrls": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packageUrl": "https://raw.githubusercontent.com/mo-0sama/adwatek-plugins-packs/main/packages/redis-manager/1.0.0/package.adwatekplugin",
+          "packageSize": 121536,
+          "packageChecksum": "c3d428c1fb2e7c9ef487164570fea76d0fc7821d3a3256ef1feea12b4ec7ec10",
+          "minPlatformVersion": "1.0.0",
+          "publishedAt": "2026-12-09T13:12:31.0037079Z"
+        }
+      ]
+    },
+    {
       "id": "software-manager",
       "latestVersion": "1.0.0",
       "name": "Software \u0026 Package Manager",
@@ -3107,7 +3179,7 @@
       "price": 0,
       "currency": "USD",
       "licenseType": "Proprietary",
-      "downloads": 2,
+      "downloads": 4,
       "rating": 0,
       "reviewCount": 0,
       "publishedAt": "2026-12-08T08:35:20.1226790",
